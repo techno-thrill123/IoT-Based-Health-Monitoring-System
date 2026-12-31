@@ -1,1 +1,1 @@
-# IoT-Based-Health-Monitoring-System
+It utilizes ThingSpeak, an IOT platform, to enable communication between user’s web browser and server. We created channels in this platform to store the data received from various devises. We integrated essential hardware components needed for our project, including the pulse sensor, and two gas sensors MQ-7 and MQ-135. We also implemented a low cost Wi-Fi module, ESP8266 NODEMCU, which enables Wi-Fi capabilities, allowing easy and efficient communication between the devices and the server.
